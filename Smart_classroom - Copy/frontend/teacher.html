@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Teacher Dashboard</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/teacher.css">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Header -->
+  <header class="header">
+    <h1>👩‍🏫 Teacher Dashboard</h1>
+    <div class="badge">Teacher</div>
+  </header>
+
+  <!-- Cards -->
+  <div class="grid">
+
+    <div class="card" onclick="openAssign()">
+      <i class="fa-solid fa-file-circle-plus"></i>
+      <h3>Assign Quiz</h3>
+      <p>Create and assign quizzes</p>
+    </div>
+
+    <div class="card" onclick="openResults()">
+      <i class="fa-solid fa-chart-line"></i>
+      <h3>View Results</h3>
+      <p>Check student performance</p>
+    </div>
+
+    <div class="card" onclick="openAnalytics()">
+      <i class="fa-solid fa-chart-pie"></i>
+      <h3>Analytics</h3>
+      <p>Visual insights & reports</p>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- JS -->
+<script src="js/teacher.js"></script>
+
+</body>
+</html>

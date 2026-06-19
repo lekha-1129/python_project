@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assign Quiz</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/assign.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Header -->
+  <h1 class="logo">📝 Assign Quiz</h1>
+
+  <!-- Form Card -->
+  <div class="card">
+
+    <input id="question" placeholder="Enter Question">
+
+    <input id="o1" placeholder="Option 1">
+    <input id="o2" placeholder="Option 2">
+    <input id="o3" placeholder="Option 3">
+    <input id="o4" placeholder="Option 4">
+
+    <select id="correct">
+      <option value="">Select Correct Answer</option>
+      <option value="0">Option 1</option>
+      <option value="1">Option 2</option>
+      <option value="2">Option 3</option>
+      <option value="3">Option 4</option>
+    </select>
+
+    <div class="buttons">
+      <button class="add" onclick="addQ()">Add Question</button>
+      <button class="submit" onclick="submitQuiz()">Submit Quiz</button>
+    </div>
+
+  </div>
+
+  <!-- Preview -->
+  <div class="preview" id="preview"></div>
+
+</div>
+
+<script src="js/assign.js"></script>
+
+</body>
+</html>
